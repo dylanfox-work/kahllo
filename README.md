@@ -8,6 +8,4 @@ Online ordering and automated order calls for restaurants.
 
 <p><img src="assets/preview.webp" alt="Kahllo ordering preview" width="760"></p>
 
-This is a public product showcase. Application source code stays private.
-
 © 2026 Dylan Fox. All rights reserved.
